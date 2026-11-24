@@ -1,0 +1,16 @@
+.intro{
+    margin:20px;
+    padding: 20px;
+}
+.intro h3{
+    display: inline;
+    color:#6455b6;
+    background-color: #d2cbfc;
+    border-radius: 20px;
+    padding: 5px;
+}
+.intro p{
+    color:rgb(77, 77, 77) ;
+    margin-top: 20px;
+    font-family:system-ui;
+}

@@ -1,44 +1,33 @@
-
-.navbar {
+.navbar{
+  padding: 5px 10px;
+  background-color: #17152B;
+  color:white;
+  height:8vh;
   display: flex;
-  justify-content: space-between;
   align-items: center;
-  padding: 20px;
-  background-color: #17152b;
+  justify-content: space-between;
+}
+.logo{
+  margin-left:5vw;
+  align-self: center;
+  color:#9F91EF;
 }
 
-.logo {
-  color: #a99aff;
-  font-size: 23px;
-  font-weight: bold;
+.logo:hover{
+  cursor: pointer;
 }
 
-
-.nav-links {
+.navlinks{
   display: flex;
   gap: 30px;
+  
+  
 }
-
-.nav-links a {
-  color: #e4e0f5;
+.navlinks a{
+  color:white;
   text-decoration: none;
-  font-size: 14px;
 }
 
-.nav-links a:hover {
-  color: #a99aff;
-}
-
-@media (max-width: 600px) {
-  .navbar {
-    padding: 18px;
-  }
-
-  .nav-links {
-    gap: 12px;
-  }
-
-  .nav-links a {
-    font-size: 12px;
-  }
+.navlinks a:hover{
+  color: #9F91EF;
 }

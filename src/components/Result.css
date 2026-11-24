@@ -1,0 +1,119 @@
+
+.result-container {
+  background-color: #ffffff;
+  margin: 45px auto;
+  width: 82%;
+  padding: 35px 40px;
+  border-radius: 20px;
+  box-shadow: 0 5px 12px rgba(0, 0, 0, 0.22);
+  box-sizing: border-box;
+}
+
+/* Result heading */
+.result-container h2 {
+  color: #6044cf;
+  font-size: 24px;
+  margin-bottom: 5px;
+}
+
+.target-role {
+  color: #444;
+  margin-bottom: 30px;
+  font-size: 15px;
+}
+
+/* Match score */
+.match-score {
+  text-align: center;
+  background-color: #f4f1ff;
+  padding: 22px;
+  border-radius: 15px;
+  margin-bottom: 25px;
+}
+
+.match-score h3 {
+  margin-bottom: 12px;
+}
+
+.score {
+  font-size: 42px;
+  font-weight: bold;
+  color: #7052db;
+  margin: 10px 0;
+}
+
+.match-score p {
+  color: #555;
+  margin-top: 8px;
+}
+
+/* Skills sections */
+.skills-found,
+.missing-skills {
+  margin-bottom: 25px;
+}
+
+.skills-found h3,
+.missing-skills h3,
+.recommendations h3 {
+  margin-bottom: 15px;
+  color: #292343;
+}
+
+/* Skill badges */
+.skill-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.skill-list span {
+  padding: 8px 15px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.skills-found .skill-list span {
+  background-color: #e3f7e9;
+  color: #237a43;
+}
+
+.missing-skills .skill-list span {
+  background-color: #fff0df;
+  color: #a65c19;
+}
+
+/* Recommendations */
+.recommendations {
+  background-color: #f8f7ff;
+  padding: 20px;
+  border-radius: 12px;
+}
+
+.recommendations ul {
+  padding-left: 22px;
+  margin-top: 12px;
+}
+
+.recommendations li {
+  margin-bottom: 12px;
+  color: #444;
+  line-height: 1.5;
+}
+
+/* Responsive design */
+@media (max-width: 600px) {
+  .result-container {
+    width: 92%;
+    padding: 22px;
+  }
+
+  .result-container h2 {
+    font-size: 20px;
+  }
+
+  .score {
+    font-size: 34px;
+  }
+}

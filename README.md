@@ -1,3 +1,69 @@
+
+
+resume-insights/
+│
+├── frontend/                  # React application
+│   │
+│   ├── public/
+│   │
+│   ├── src/
+│   │   ├── components/
+│   │   │   ├── Navbar.jsx
+│   │   │   ├── ResumeUpload.jsx
+│   │   │   ├── JobSelector.jsx
+│   │   │   └── Result.jsx
+│   │   │
+│   │   ├── pages/
+│   │   │   ├── Home.jsx
+│   │   │   └── About.jsx
+│   │   │
+│   │   ├── services/
+│   │   │   └── api.js
+│   │   │
+│   │   ├── App.jsx
+│   │   ├── App.css
+│   │   ├── index.css
+│   │   └── main.jsx
+│   │
+│   └── package.json
+│
+├── backend/                   # Flask application
+│   │
+│   ├── app.py                 # Main Flask application
+│   ├── config.py              # Configuration
+│   ├── requirements.txt       # Python dependencies
+│   │
+│   ├── routes/
+│   │   └── resume_routes.py   # API endpoints
+│   │
+│   ├── services/
+│   │   ├── pdf_extractor.py   # Extract PDF text
+│   │   └── analyzer.py        # Coordinate analysis
+│   │
+│   ├── ml/
+│   │   ├── preprocessing.py   # Clean resume text
+│   │   ├── skill_extractor.py # Extract skills
+│   │   ├── matcher.py         # Match resume to role
+│   │   └── classifier.py     # ML classification
+│   │
+│   ├── data/
+│   │   └── job_profiles.json # Required skills by role
+│   │
+│   └── models/
+│       └── role_classifier.pkl
+│
+└── README.md
+
+
+
+
+
+
+
+
+
+
+
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.

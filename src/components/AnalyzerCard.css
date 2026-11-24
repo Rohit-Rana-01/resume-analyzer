@@ -1,0 +1,28 @@
+
+.analyzer-card{
+    max-width: 999px;
+    width:80vw;
+    margin: 0  auto 50px;
+    background-color:white;
+    padding: 20px;
+    height: auto;
+    border-radius: 20px;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.4);
+
+}
+
+.analyzer-card button{
+    height: 40px;
+    width: 100%;
+    font-size: larger;
+    border-radius: 10px;
+    font-weight: 900;
+    color: white;
+    background-color:#7157D9 ;
+    border: none;
+    
+}
+.analyzer-card button:hover{
+    background-color: #4c3c8f;
+}
+

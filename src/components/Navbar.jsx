@@ -5,13 +5,12 @@ function Navbar() {
   return (
     <nav className="navbar">
       <div className="logo">
-      <span>Resume Insights</span>
+        <h2>Resume Insight</h2>
       </div>
-
-      <div className="nav-links">
-        <a href="#upload-box">Start</a>
-        <a href="#features">Features</a>
-        <a href="#about">About</a>
+      <div className="navlinks">
+        <a href="">Home</a>
+        <a href="">About</a>
+        <a href="">features</a>
       </div>
     </nav>
   );
