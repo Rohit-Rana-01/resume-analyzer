@@ -40,16 +40,6 @@ function Result() {
         </div>
       </div>
 
-      {/* Recommendations */}
-      <div className="recommendations">
-        <h3>Improvement Suggestions</h3>
-        <ul>
-          <li>Strengthen your knowledge of machine learning algorithms.</li>
-          <li>Build projects using Flask and deploy them.</li>
-          <li>Improve your statistical concepts.</li>
-        </ul>
-      </div>
-
     </div>
   );
 }
